@@ -11,4 +11,4 @@ A simple JavaScript project that fetches random quotes from an API.
 ## Technologies Used
 - HTML
 - CSS
-- JavaScript 
+- JavaScript
